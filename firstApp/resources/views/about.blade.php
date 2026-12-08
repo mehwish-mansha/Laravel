@@ -1,3 +1,11 @@
+@vite([resources/css/app.css])
+
+@php
+    $num = 43;
+    $userData = "Work...";
+    $userDataEmpty = "";
+@endphp
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +17,24 @@
 </head>
 <body>
 
-<h1>About Us</h1>
+<h1>Laravel: PHP Conditions</h1>
 
 </body>
 </html>
+
+@if($num > 20)
+    <p>Value is greater than {{$num}}</p>
+@else
+    <p>Value is less than {{$num}}</p>
+@endif
+
+
+@isset($userData)
+    <p>Here's the user's data {{$userData}}</p>
+@endisset
+
+
+@empty($userDataEmpty)
+    <p>User data isn't available</p>
+@endempty
+

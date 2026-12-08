@@ -14,7 +14,7 @@
 </head>
 <body>
 
-<h1>Laravel First App</h1>
+<h1>Welcome {{$user}}</h1>
 <h2>{{$firstName}}</h2>
 
 </body>
